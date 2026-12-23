@@ -1,17 +1,44 @@
-# React + Vite
+Bukado Automobile Electrical | BAE Engineering
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive client website built with React, Vite and Tailwind CSS 4.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive layouts for mobile, tablet and desktop
+- Interactive automotive photo viewer
+- Selectable service cards and enquiry links
+- About, Why Choose Us and Director Profile sections
+- Click-to-call numbers and Google Maps link
+- Mobile navigation and reduced-motion support
 
-## React Compiler
+## Client
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Business** — Bukado Automobile Electrical (BAE Engineering)
 
-## Expanding the ESLint configuration
+**Director** — Akpudo Chukwuebuka C.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Bukado
+**Location** — No 18 Ejindu Street, Coal Camp, Enugu, opposite Ejindu Park
+
+## Technologies
+
+- React
+- Tailwind CSS 4
+- Vite
+- JavaScript
+
+## Run locally
+
+Use Node.js 20.19+ or 22.12+. Open a terminal in this folder and run
+
+```sh
+npm install
+npm run dev
+```
+
+Open the address printed by Vite. Press Ctrl+C to stop the server.
+
+## Production build
+
+```sh
+npm run build
+npm run preview
