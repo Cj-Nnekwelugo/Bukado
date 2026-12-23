@@ -67,13 +67,13 @@ export function Why() {
           className="h-20 w-20 shrink-0 rounded-full object-cover object-top sm:h-24 sm:w-24"
         />
         <div>
-          <p className={eyebrow + ' mb-2 text-slate-ink'}>Director profile</p>
-          <h3 className="text-xl font-bold tracking-tight sm:text-2xl">{business.director}</h3>
+          <p className={eyebrow + ' mb-2 text-slate-ink'}>Electrical Technician profile</p>
+          <h3 className="text-xl font-bold tracking-tight sm:text-2xl">{business.technician}</h3>
           <p className="mt-2 text-sm leading-relaxed text-slate-ink sm:text-base">
-            Director, {business.name}
+              {business.name}
           </p>
           <p className="mt-2 text-sm leading-relaxed text-slate-ink">
-            {business.alternateName} · Coal Camp, Enugu
+            No 18 Ejindu Street, Coal Camp, Enugu 
           </p>
         </div>
       </article>
