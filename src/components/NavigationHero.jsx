@@ -4,8 +4,11 @@ import { business, photos } from '../data';
 import { container, eyebrow, button } from '../ui';
 
 export function Brand() {
-  return <a href="#top" aria-label="Bukado Automobile Electrical home" className="inline-flex items-center gap-2.5 text-white">
-    <BrandMark />
+  return <a href="#top" aria-label="Bukado Automobile Electrical home"
+    className="inline-flex items-center gap-2.5 rounded-lg  px-3 py-2 text-white transition hover:border-white/40 hover:bg-white/[.07] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+    <span className="grid h-11 w-11 place-items-center rounded-md border">
+      <BrandMark />
+    </span>
     <span className="leading-none">
       <strong className="block text-[23px] font-black tracking-[-0.055em]">BUKADO</strong>
       <small className="mt-0.5 block text-[8px] font-semibold uppercase tracking-[0.12em] text-white/75">Automobile Electrical</small>
