@@ -92,7 +92,7 @@ export function Contact({ enquiry }) {
       </div>
       <div className="grid gap-x-8 gap-y-6 border-t border-white/15 pt-6 sm:grid-cols-2">
         <div>
-          <div className="mb-3 flex items-center gap-3"><Icon name="phone" /><p className={eyebrow + ' text-white/55'}>Phone</p></div>
+          <div className="mb-3 flex items-center gap-3"><Icon name="phone" /><p className={eyebrow + ' text-white/55'}>Phone or WhatsApp</p></div>
           {business.phones.map(phone => <a key={phone} href={'tel:' + phone} className="block text-sm font-bold hover:underline">{phone}</a>)}
         </div>
         <div>
