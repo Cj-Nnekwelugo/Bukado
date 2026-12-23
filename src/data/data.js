@@ -7,7 +7,6 @@ export const business = {
   "technician": "Akpudo Chukwuebuka C.",
   "phones": [
     "08162184960",
-    "09022953200",
     "08104540322"
 
   ],
