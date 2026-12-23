@@ -25,16 +25,21 @@ export function Header() {
   return <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0d0d0d]/95 text-white backdrop-blur-lg">
     <div className={container + ' flex min-h-[72px] items-center justify-between gap-4'}>
       <Brand />
-      <button className="rounded-full border border-white/40 px-4 py-2 text-sm font-semibold md:hidden"
+      <button type="button" className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/35 transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white md:hidden"
+        aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
         aria-expanded={open} aria-controls="nav" onClick={() => setOpen(!open)}>
-        Menu <span aria-hidden="true">☰</span>
+        <span aria-hidden="true" className="flex w-[18px] flex-col gap-1">
+          <span className={'h-px w-full bg-current transition ' + (open ? 'translate-y-[5px] rotate-45' : '')} />
+          <span className={'h-px w-full bg-current transition ' + (open ? 'opacity-0' : '')} />
+          <span className={'h-px w-full bg-current transition ' + (open ? '-translate-y-[5px] -rotate-45' : '')} />
+        </span>
       </button>
       <nav id="nav" aria-label="Main navigation" className={
         (open ? 'flex' : 'hidden') + ' absolute left-0 right-0 top-full flex-col gap-1 border-b border-white/15 bg-[#0d0d0d] px-5 py-4 md:static md:flex md:flex-row md:items-center md:gap-6 md:border-0 md:bg-transparent md:p-0'
       }>
         {links.map(([label, id]) => <a key={id} href={'#' + id} onClick={() => setOpen(false)}
           className={'rounded-full text-sm font-semibold transition ' + (id === 'contact'
-            ? 'border border-white/40 px-4 py-2.5 text-white hover:bg-white hover:text-ink'
+            ? 'inline-flex w-full items-center justify-center whitespace-nowrap rounded-full border border-white bg-white px-5 py-3 text-ink shadow-sm transition hover:border-fog hover:bg-fog focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white md:w-auto md:py-2.5'
             : 'px-3 py-2 text-white/75 hover:text-white')}>
           {label}{id === 'contact' && ' ↗'}
         </a>)}
