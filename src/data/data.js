@@ -4,7 +4,7 @@ import battery from '../assets/battery-image.jpg';
 export const business = {
   "name": "Bukado Automobile Electrical",
   "alternateName": "BAE Engineering",
-  "director": "Akpudo Chukwuebuka C.",
+  "technician": "Akpudo Chukwuebuka C.",
   "phones": [
     "08162184960",
     "09022953200",
