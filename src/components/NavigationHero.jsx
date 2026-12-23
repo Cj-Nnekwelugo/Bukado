@@ -107,12 +107,12 @@ export function Hero() {
         </div>
       </div>
     </div>
-    <div className="absolute bottom-4 right-4 z-20 flex items-center gap-2 text-white/70 sm:bottom-6 sm:right-5 sm:gap-3 md:right-8 lg:right-14" aria-live="polite">
+    <div className="absolute bottom-4 right-4 z-20 flex items-center gap-2 text-white/600 font-bold sm:bottom-6 sm:right-5 sm:gap-3 md:right-8 lg:right-14" aria-live="polite ">
       <span className={eyebrow + ' hidden sm:inline'}>{photos[active].label}</span>
       <span className="font-mono text-[10px]">{String(active + 1).padStart(2, '0')} / {String(photos.length).padStart(2, '0')}</span>
       {[-1, 1].map(direction => <button key={direction} type="button" onClick={() => step(direction)}
         aria-label={direction === -1 ? 'Previous photograph' : 'Next photograph'}
-        className="grid h-9 w-9 place-items-center rounded-full border border-white/30 text-sm transition hover:bg-white hover:text-ink">
+        className="grid h-9 w-9 place-items-center text-white rounded-full border  text-sm transition hover:bg-white hover:text-ink">
         {direction === -1 ? '←' : '→'}
       </button>)}
     </div>
