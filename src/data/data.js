@@ -7,7 +7,9 @@ export const business = {
   "director": "Akpudo Chukwuebuka C.",
   "phones": [
     "08162184960",
-    "09022953200"
+    "09022953200",
+    "08104540322"
+
   ],
   "address": "No 18 Ejindu Street, Coal Camp, Enugu, opposite Ejindu Park",
   "mapQuery": "No 18 Ejindu Street, Coal Camp, Enugu"
