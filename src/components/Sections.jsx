@@ -53,22 +53,25 @@ export function Why() {
         {reasons.map(([icon, title, description], index) => <article key={title}
           data-reveal
           style={{ transitionDelay: `${index * 100}ms` }}
-          className="min-h-[185px] border border-black/15 bg-paper p-5 transition duration-200 hover:-translate-y-1 hover:bg-white sm:p-7">
-          <div className="mb-7 flex items-center justify-between text-ink">
-            <Icon name={icon} className="h-6 w-6 shrink-0" />
-            <span className={eyebrow + ' text-slate-ink'}>0{index + 1}</span>
+          className="group relative min-h-[185px] overflow-hidden rounded-2xl border border-black/10 bg-white/70 p-5 shadow-[0_10px_28px_rgba(16,16,16,0.05)] transition duration-200 before:absolute before:-right-8 before:-top-8 before:z-0 before:h-24 before:w-24 before:rounded-full before:bg-[#dfe4e8]/70 before:transition-transform hover:-translate-y-1 hover:border-black/20 hover:bg-white hover:shadow-[0_16px_34px_rgba(16,16,16,0.1)] group-hover:before:scale-125 sm:p-7">
+          <div className="relative z-10 mb-7 flex items-center justify-between text-ink">
+            <span className="grid h-11 w-11 place-items-center rounded-full border border-black/5 bg-white shadow-sm">
+              <Icon name={icon} className="h-5 w-5 shrink-0" />
+            </span>
+            <span className={eyebrow + ' rounded-full border border-black/10 bg-white/70 px-3 py-1 text-slate-ink'}>0{index + 1}</span>
           </div>
-          <h3 className="text-[19px] font-bold leading-tight tracking-tight">{title}</h3>
-          <p className="mt-3 text-sm leading-[1.65] text-slate-ink">{description}</p>
+          <h3 className="relative z-10 text-[19px] font-bold leading-tight tracking-tight">{title}</h3>
+          <p className="relative z-10 mt-3 text-sm leading-[1.65] text-slate-ink">{description}</p>
         </article>)}
       </div>
-      <article data-reveal className="mt-8 grid grid-cols-[64px_minmax(0,1fr)] items-center gap-4 border border-black/15 bg-paper px-4 py-5 sm:mt-10 sm:grid-cols-[96px_minmax(0,1fr)] sm:gap-5 sm:px-7 sm:py-6 md:min-h-[150px]">
+      <article data-reveal className="relative mt-8 grid grid-cols-[64px_minmax(0,1fr)] items-center gap-4 overflow-hidden rounded-3xl border border-black/10 bg-white/75 px-4 py-5 shadow-[0_12px_32px_rgba(16,16,16,0.07)] before:absolute before:-right-10 before:-top-12 before:h-40 before:w-40 before:rounded-full before:border-[18px] before:border-[#dfe4e8]/60 sm:mt-10 sm:grid-cols-[96px_minmax(0,1fr)] sm:gap-5 sm:px-7 sm:py-6 md:min-h-[150px]">
+        <span aria-hidden="true" className="pointer-events-none absolute right-8 top-8 h-3 w-3 rounded-full bg-ink/15" />
         <img
           src={directorProfile}
           alt={`Portrait of ${business.director}`}
-          className="h-16 w-16 rounded-full object-cover object-top sm:h-24 sm:w-24"
+          className="relative z-10 h-16 w-16 rounded-full border-4 border-white object-cover object-top shadow-md sm:h-24 sm:w-24"
         />
-        <div className="min-w-0">
+        <div className="relative z-10 min-w-0">
           <p className={eyebrow + ' mb-2 text-slate-ink'}>Electrical Technician profile</p>
           <h3 className="break-words text-lg font-bold tracking-tight sm:text-2xl">{business.technician}</h3>
           <p className="mt-2 text-sm leading-relaxed text-slate-ink sm:text-base">
