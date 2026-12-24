@@ -113,7 +113,6 @@ export function Footer() {
       <Brand /><p className="text-sm text-white/65">© {new Date().getFullYear()} Bukado  Automobile Electrical. All rights reserved. Designed by <a href="https://portfolio-sigma-bay-48.vercel.app/" target="_blank" rel="noopener noreferrer" className="hover:underline text-white hover:text-red-100 ">CJ</a>.</p>
       <a href="#top" className="text-sm font-semibold hover:underline">Back to top ↑</a>
     </div>
-    
   </footer>;
 }
 
