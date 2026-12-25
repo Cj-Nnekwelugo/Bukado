@@ -39,7 +39,7 @@ export function Header() {
       mobileQuery.removeEventListener('change', onBreakpointChange);
     };
   }, []);
-  return <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0d0d0d]/95 text-white backdrop-blur-lg">
+  return <header className="sticky top-0 z-30 border-b border-white/15 bg-[#0d0d0d]/70 text-white backdrop-blur-xl">
     <div className={container + ' flex min-h-[72px] items-center justify-between gap-4'}>
       <Brand />
       <motion.button type="button" whileTap={tapPress} className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/35 transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white md:hidden"
@@ -52,14 +52,14 @@ export function Header() {
         </span>
       </motion.button>
       <nav id="nav" aria-label="Main navigation" className={
-        (open ? 'flex' : 'hidden') + ' absolute left-0 right-0 top-full flex-col gap-1 border-b border-white/15 bg-[#0d0d0d] px-5 py-4 shadow-xl md:static md:flex md:flex-row md:items-center md:gap-6 md:border-0 md:bg-transparent md:p-0 md:shadow-none'
+        (open ? 'flex' : 'hidden') + ' absolute left-0 right-0 top-full flex-col gap-1 border-b border-white/15 bg-[#0d0d0d]/85 px-5 py-4 shadow-xl backdrop-blur-xl md:static md:flex md:flex-row md:items-center md:gap-6 md:border-0 md:bg-transparent md:p-0 md:shadow-none'
       }>
         <motion.div variants={staggerVariants} initial={false}
           className="flex flex-col gap-1 md:flex-row md:items-center md:gap-6"
           animate={isMobile ? (open ? 'visible' : 'hidden') : 'visible'}>
           {links.map(([label, id]) => <motion.a key={id} href={'#' + id} onClick={() => setOpen(false)}
             variants={revealVariants} whileHover={hoverLift} whileTap={tapPress}
-            className={'nav-link-shake rounded-md text-sm font-semibold transition ' + (id === 'contact'
+            className={'rounded-md text-sm font-semibold transition ' + (id === 'contact'
               ? 'inline-flex w-full items-center justify-center whitespace-nowrap rounded-full border border-white bg-white px-5 py-3 text-ink shadow-sm transition hover:border-fog hover:bg-fog focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white md:w-auto md:py-2.5'
               : 'px-3 py-3 text-white/75 hover:bg-white/[.06] hover:text-white md:py-2')}>
             {label}{id === 'contact' && ' ↗'}
