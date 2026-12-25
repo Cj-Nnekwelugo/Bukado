@@ -41,7 +41,7 @@ export function Header() {
         (open ? 'flex' : 'hidden') + ' absolute left-0 right-0 top-full flex-col gap-1 border-b border-white/15 bg-[#0d0d0d] px-5 py-4 shadow-xl md:static md:flex md:flex-row md:items-center md:gap-6 md:border-0 md:bg-transparent md:p-0 md:shadow-none'
       }>
         {links.map(([label, id]) => <a key={id} href={'#' + id} onClick={() => setOpen(false)}
-          className={'rounded-md text-sm font-semibold transition ' + (id === 'contact'
+          className={'nav-link-shake rounded-md text-sm font-semibold transition ' + (id === 'contact'
             ? 'inline-flex w-full items-center justify-center whitespace-nowrap rounded-full border border-white bg-white px-5 py-3 text-ink shadow-sm transition hover:border-fog hover:bg-fog focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white md:w-auto md:py-2.5'
             : 'px-3 py-3 text-white/75 hover:bg-white/[.06] hover:text-white md:py-2')}>
           {label}{id === 'contact' && ' ↗'}
