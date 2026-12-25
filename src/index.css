@@ -36,6 +36,18 @@
   animation: var(--animate-page-enter);
 }
 
+.nav-link-shake:hover,
+.nav-link-shake:focus-visible {
+  animation: nav-link-shake 500ms ease-in-out infinite;
+}
+
+@keyframes nav-link-shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-3px); }
+  50% { transform: translateX(3px); }
+  75% { transform: translateX(-2px); }
+}
+
 [data-reveal].reveal-pending {
   opacity: 0;
   clip-path: inset(0 0 12% 0);
